@@ -1,0 +1,2 @@
+# ML weights live here at runtime. Actual .pt / .onnx files are gitignored.
+# Download instructions are in docs/SETUP.md.

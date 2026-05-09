@@ -1,0 +1,87 @@
+# ============================
+# OS / Editor
+# ============================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ============================
+# Node / Next.js (frontend)
+# ============================
+node_modules/
+.next/
+out/
+build/
+dist/
+.turbo/
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+
+# ============================
+# Python / FastAPI (backend)
+# ============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+*.egg-info/
+.eggs/
+
+# ============================
+# Env files (NEVER commit)
+# ============================
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+!*.env.example
+
+# ============================
+# ML weights & datasets
+# ============================
+backend/ml_weights/*.pt
+backend/ml_weights/*.onnx
+backend/ml_weights/*.weights
+backend/datasets/
+*.h5
+
+# ============================
+# Logs / runtime
+# ============================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ============================
+# Docker
+# ============================
+.docker/
+docker-compose.override.yml
+
+# ============================
+# Misc
+# ============================
+coverage/
+*.tmp
+*.bak
+.cache/
